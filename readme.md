@@ -49,6 +49,7 @@ The classic 2017 transformer exists in this lab only as the **control group** �
 | Grammar | 3/10 | Prose breaks at ~8–10 tokens; one fossil attractor (`is been`) tracked as a maturity marker |
 | Facts | 1/10 | Invents values with perfect formatting — the exact disease the external-memory organ exists to cure |
 | Conversation / instructions | 0/10 | Her world contains no dialogue yet; the teachers phase comes later |
+| Q&A from her exact library — **La Voz Prestada** | **Live (v1.4)** | Answers domain questions with verbatim text from her own corpus (English and Spanish), and says "that is not in my world yet" when it holds no answer. Zero extra training — an organ transplant, not more school |
 
 ## Roadmap
 
